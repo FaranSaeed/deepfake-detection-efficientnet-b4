@@ -1,0 +1,28 @@
+# ================================================
+# Deepfake Detection API — Backend Requirements
+# ================================================
+
+# FastAPI web framework
+fastapi>=0.115.0
+
+# ASGI server (run with: uvicorn app:app --reload)
+uvicorn[standard]>=0.30.6
+
+# File upload / form support
+python-multipart>=0.0.9
+
+
+# PyTorch — latest CPU version
+# For CUDA GPU support, install manually:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+torch>=2.9.0
+torchvision>=0.20.0
+
+# Image processing
+Pillow>=10.4.0
+
+# Video processing
+opencv-python>=4.10.0.84
+
+# Numerical computing
+numpy>=1.26.4
